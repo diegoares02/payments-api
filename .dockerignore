@@ -1,0 +1,10 @@
+bin/
+obj/
+
+.env
+
+.vs/
+.vscode/
+
+.git
+.gitignore
